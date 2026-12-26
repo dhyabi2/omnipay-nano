@@ -1,0 +1,27 @@
+{
+    "name": "dhyabi2/omnipay-nano",
+    "type": "library",
+    "description": "Nano (XNO) gateway for the Omnipay payment processing library, confirmed by reading a Nano node",
+    "keywords": ["omnipay", "payment", "gateway", "merchant", "pay", "purchase", "nano", "xno", "cryptocurrency"],
+    "homepage": "https://github.com/dhyabi2/omnipay-nano",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "omnipay/common": "^3.2"
+    },
+    "require-dev": {
+        "omnipay/tests": "^4.1",
+        "php-http/guzzle7-adapter": "^1",
+        "php-http/mock-client": "^1.6"
+    },
+    "autoload": {
+        "psr-4": { "Omnipay\\Nano\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Omnipay\\Nano\\Tests\\": "tests/" }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": { "php-http/discovery": true }
+    }
+}
