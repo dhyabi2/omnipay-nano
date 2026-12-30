@@ -8,13 +8,8 @@ settles in about a second. The gateway only reads from a Nano node over its
 
 ## Installation
 
-The package is not on Packagist yet, so add the repository to your `composer.json`:
-
-```json
-{
-    "repositories": [{ "type": "vcs", "url": "https://github.com/dhyabi2/omnipay-nano" }],
-    "require": { "dhyabi2/omnipay-nano": "dev-main" }
-}
+```bash
+composer require dhyabi2/omnipay-nano
 ```
 
 It needs PHP 8.1+ and `omnipay/common` 3.2+, and you also need a PSR-18 HTTP client such as
